@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title> Opdracht 5.1 JavaScript DOM Manipulation</title>
+    <link rel="stylesheet" href="script.js">
+    <script>
+        window.onload = function() {
+        var HeadingToAdjust = document.getElementById("TestHeader2");
+        HeadingToAdjust.style.color = "red";
+        document.getElementById("TestHeader1").innerHTML = "New text!";
+        };
+    </script>
+</head>
+<body>
+    <h1 id="TestHeader1">TestHeader 1</h1>
+    <h1 id="TestHeader2">TestHeader 2</h1>
+</body>
+</html>
