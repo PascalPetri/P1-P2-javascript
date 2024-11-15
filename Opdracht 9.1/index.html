@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cookiewall</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    
+    <button onclick="showCookieWall()">Open Cookiewall</button>
+
+    <div id="overlay"></div>
+
+   
+    <div id="cookiewall">
+        <p>Geef je leeftijd op:</p>
+        <input type="number" id="ageInput" placeholder="leeftijd">
+        <button onclick="checkAge()">Verifiëren</button>
+    </div>
+
+ 
+    <div class="red-page" id="redPage">
+        <p>Helaas, je bent te jong!</p>
+    </div>
+
+    <script src="app.js"></script>
+</body>
+</html>
