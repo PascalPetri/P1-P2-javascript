@@ -1,0 +1,77 @@
+body {
+    font-family: Arial, sans-serif; 
+    display: flex;
+    flex-direction: column; 
+    align-items: center; 
+    justify-content: center; 
+    height: 100vh; 
+    margin: 0;
+}
+
+.container {
+    display: flex;
+    gap: 20px;
+    justify-content: center;
+}
+
+#game-screen {
+    width: 450px;
+    height: 450px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    border: 2px solid black;
+    cursor: pointer;
+}
+
+#result {
+    margin-top: 20px;
+    font-size: 18px;
+    text-align: center;
+    margin-left: -250px;
+}
+
+#leaderboard {
+    font-size: 16px;
+}
+
+#leaderboard ul {
+    padding: 0;
+    list-style: none;
+}
+
+h1 {
+    font-family: 'Permanent Marker', cursive; 
+    font-size: 72px;
+    color: #8A2BE2; 
+    text-shadow: 
+      3px 3px 5px rgba(0, 0, 255, 0.8), 
+      -3px -3px 5px rgba(138, 43, 226, 0.6), 
+      4px 4px 15px rgba(75, 0, 130, 0.7); 
+    letter-spacing: 5px;
+    background: linear-gradient(to left, #8A2BE2, #00BFFF ); 
+    -webkit-background-clip: text;
+    color: transparent;
+    padding: 20px;
+    text-align: center;
+    margin: 0;
+    text-transform: uppercase; 
+    border-bottom: 5px solid #4B0082; 
+  }
+  
+  @keyframes chaos-effect {
+    0% {
+      text-shadow: 3px 3px 5px rgba(0, 0, 255, 0.8), -3px -3px 5px rgba(138, 43, 226, 0.6);
+    }
+    50% {
+      text-shadow: 4px 4px 10px rgba(75, 0, 130, 1), -4px -4px 15px rgba(138, 43, 226, 0.8);
+    }
+    100% {
+      text-shadow: 3px 3px 5px rgba(0, 0, 255, 0.8), 4px 4px 10px rgba(75, 0, 130, 0.7);
+    }
+  }
+  
+  h1:hover {
+    animation: chaos-effect 1.5s infinite alternate; 
+  }
